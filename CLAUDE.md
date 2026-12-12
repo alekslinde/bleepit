@@ -1,7 +1,5 @@
 # bleepit — Claude Config
 
-> Inherits global values from ~/.claude/CLAUDE.md
-
 ---
 
 ## Project Context
